@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Brian Alvarenga Perdomo</title>
+  <style>
+    :root{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.4}
+    html,body{height:100%;margin:0;background:#fff;color:#111}
+    a:focus,a:hover{outline:3px solid #ffbf47;outline-offset:2px}
+    .container{max-width:900px;margin:1.5rem auto;padding:1rem}
+    header,main,footer{padding:0.5rem}
+    header h1{font-size:1.7rem;margin:0}
+    .profile{display:flex;gap:1rem;align-items:center}
+    .avatar{width:96px;height:96px;border-radius:8px;background:#ddd;flex:0 0 96px;display:flex;align-items:center;justify-content:center}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    section{border:1px solid #e6e6e6;padding:1rem;margin:1rem 0;border-radius:6px}
+    h2{margin:0 0 .25rem 0}
+    .meta{font-size:0.9rem;color:#444}
+    .project-links a{display:inline-block;margin-right:0.5rem}
+    @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+  </style>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="sr-only" href="#main">Skip to main content</a>
+  <div class="container">
+    <header role="banner">
+      <div class="profile" aria-label="Author info">
+        <div class="avatar" aria-hidden="true">BA</div>
+        <div>
+          <h1 id="page-title">Brian Alvarenga Perdomo</h1>
+          <p class="meta">Student Web Designer — accessible HTML portfolio</p>
+        </div>
+      </div>
+      <nav aria-label="Primary navigation">
+        <ul>
+          <li><a href="#project-1">Project One</a></li>
+          <li><a href="#project-2">Project Two</a></li>
+          <li><a href="#project-3">Project Three</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" role="main" tabindex="-1">
+      <p class="sr-only">Main portfolio content: three project sections with descriptions and links.</p>
+
+      <section id="project-1" aria-labelledby="proj1-label">
+        <h2 id="proj1-label">Project One — Responsive Landing Page</h2>
+        <p class="meta">HTML only — 2026 — Role: Designer &amp; Markup</p>
+        <figure>
+          <svg width="320" height="120" role="img" aria-label="Screenshot placeholder for Project One" xmlns="http://www.w3.org/2000/svg" focusable="false">
+            <rect width="100%" height="100%" fill="#f3f3f3" />
+            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#999">Landing page mockup</text>
+          </svg>
+          <figcaption class="sr-only">Mockup screenshot: responsive landing page showing hero, CTA, and features.</figcaption>
+        </figure>
+        <p>A clean, responsive landing page built using semantic HTML. Focus on accessible headings, logical document order, and meaningful link text.</p>
+        <ul>
+          <li>Semantic structure for screen readers</li>
+          <li>Keyboard-focusable elements and clear skip link</li>
+        </ul>
+        <div class="project-links">
+          <a href="#project-1" aria-label="Read more about Project One">Read details</a>
+        </div>
+      </section>
+
+      <section id="project-2" aria-labelledby="proj2-label">
+        <h2 id="proj2-label">Project Two — Accessible Form</h2>
+        <p class="meta">HTML only — 2025 — Role: UX &amp; Markup</p>
+        <figure>
+          <svg width="320" height="120" role="img" aria-label="Screenshot placeholder for Project Two" xmlns="http://www.w3.org/2000/svg" focusable="false">
+            <rect width="100%" height="100%" fill="#eef6ff" />
+            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#3b6fa5">Accessible form mockup</text>
+          </svg>
+          <figcaption class="sr-only">Mockup screenshot: accessible contact form with labels and validation hints.</figcaption>
+        </figure>
+        <p>This project demonstrates an accessible HTML form with clear labels, fieldset/legend grouping, and inline instructions for assistive tech.</p>
+        <ul>
+          <li>Labels associated with inputs</li>
+          <li>Logical error hint placement (progressive enhancement possible)</li>
+        </ul>
+        <div class="project-links">
+          <a href="#project-2" aria-label="Read more about Project Two">Read details</a>
+        </div>
+      </section>
+
+      <section id="project-3" aria-labelledby="proj3-label">
+        <h2 id="proj3-label">Project Three — Content-Focused Article</h2>
+        <p class="meta">HTML only — 2024 — Role: Content &amp; Structure</p>
+        <figure>
+          <svg width="320" height="120" role="img" aria-label="Screenshot placeholder for Project Three" xmlns="http://www.w3.org/2000/svg" focusable="false">
+            <rect width="100%" height="100%" fill="#fff4e6" />
+            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#b86a00">Article layout mockup</text>
+          </svg>
+          <figcaption class="sr-only">Mockup screenshot: article layout emphasizing readable typography and headings.</figcaption>
+        </figure>
+        <p>An article layout that prioritizes readable markup: meaningful headings, lists, and properly ordered content for screen readers.</p>
+        <ul>
+          <li>Clear document outline</li>
+          <li>Readable font sizes and spacing</li>
+        </ul>
+        <div class="project-links">
+          <a href="#project-3" aria-label="Read more about Project Three">Read details</a>
+        </div>
+      </section>
+    </main>
+
+    <footer role="contentinfo">
+      <p>Contact: <a href="mailto:brian@example.com">brian@example.com</a></p>
+      <p>Last updated: <time datetime="2026-02-26">February 26, 2026</time></p>
+    </footer>
+  </div>
+</body>
+</html>
